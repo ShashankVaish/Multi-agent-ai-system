@@ -54,7 +54,7 @@ const Footer = () => {
                 asChild
               >
                 <a
-                  href="https://github.com/Rohit1419/Customer-Support-AI-Agent"
+                  href="https://github.com/Divyam-Goel-airu-200/agentdemo.git"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -69,7 +69,7 @@ const Footer = () => {
                 className="rounded-full border-2 border-gray-300 dark:border-gray-600 hover:border-gray-900 dark:hover:border-gray-400 transition-all duration-200"
                 asChild
               >
-                <a href="mailto:rohit1419official@gmail.com">
+                <a href="mailto:divyamairu200@gmail.com">
                   <Mail className="mr-2 h-5 w-5" />
                   Let's Connect
                 </a>
@@ -79,7 +79,7 @@ const Footer = () => {
             {/* Social Links */}
             <div className="flex justify-center gap-6 mt-8">
               <a
-                href="https://github.com/Rohit1419"
+                href="https://github.com/Divyam-Goel-airu-200"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex flex-col items-center"
@@ -92,7 +92,7 @@ const Footer = () => {
                 </span>
               </a>
               <a
-                href="https://linkedin.com/in/rohit-kumar-1419"
+                href="https://www.linkedin.com/in/divyam-goell-mern/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex flex-col items-center"
@@ -105,7 +105,7 @@ const Footer = () => {
                 </span>
               </a>
               <a
-                href="https://buymeacoffee.com/rohit1419"
+                href="https://buymeacoffee.com/divyamgoel"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex flex-col items-center"
@@ -128,11 +128,11 @@ const Footer = () => {
             <p className="text-sm text-gray-600 dark:text-gray-400">
               © {currentYear} Built with{" "}
               <Heart className="inline w-4 h-4 text-red-500 fill-current mx-1" />
-              by Rohit Gite using NestJS & Gemini AI
+              by Divyam Gite using NestJS & Gemini AI
             </p>
             <div className="flex space-x-6">
               <a
-                href="https://github.com/Rohit1419/Customer-Support-AI-Agent/blob/main/LICENSE"
+                href="https://github.com/Divyam-Goel-airu-200/agentdemo/blob/main/LICENSE"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors"
@@ -140,7 +140,7 @@ const Footer = () => {
                 MIT License
               </a>
               <a
-                href="https://github.com/Rohit1419"
+                href="https://github.com/Divyam-Goel-airu-200"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors"
