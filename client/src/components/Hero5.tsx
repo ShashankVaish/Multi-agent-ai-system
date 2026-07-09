@@ -206,7 +206,7 @@ export default function Hero5() {
             }`}
           >
             <a
-              href="https://github.com/Rohit1419/Customer-Support-AI-Agent"
+              href="https://github.com/Divyam-Goel-airu-200/agentdemo"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center px-6 sm:px-8 py-3 sm:py-4 bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-full font-medium text-base sm:text-lg transition-all duration-200 hover:bg-gray-800 dark:hover:bg-gray-200 hover:scale-105 hover:shadow-lg"
